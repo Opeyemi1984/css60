@@ -1,0 +1,45 @@
+!DOCTYPE html>
+<html>
+    <head><title>postioning</title>
+        <style>
+            html{
+                background-color: aqua;
+            }
+            .static{
+                position: static;
+                background-color: blueviolet;
+            }
+            .relative{
+                background-color: aquamarine;
+                position: relative;
+                top: 20px;
+                left: 50px;
+
+            }
+            .absolute{
+                background-color: brown;
+                position: relative;
+                top: 20px;
+                left: 50px;
+            }
+            .child{
+                position: absolute;
+                top: 0px;
+                left: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="static"><h1>static</h1>
+        <p>This is the normal position of an element</p></div>
+        <div class="relative">
+            <h1>relative</h1>
+            <P>moves relative to orginal position</P>
+        </div>
+        <div class="absolute"><h1>absolute</h1>
+        <p class="child">position to the nearstest positioned parent</p></div>
+        <div class="relative">
+            <h1>relative</h1>
+            <P>moves relative to orginal position</P>
+    </body>
+</html>
